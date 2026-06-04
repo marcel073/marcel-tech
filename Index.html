@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcel Tech | Excellence Numérique</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(0,0,0,0.95);
+    border-bottom:1px solid #d4af37;
+    z-index:1000;
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#d4af37;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#d4af37;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:
+    linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content h1{
+    font-size:60px;
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    border:2px solid #d4af37;
+    color:#d4af37;
+    text-decoration:none;
+    transition:0.4s;
+}
+
+.btn:hover{
+    background:#d4af37;
+    color:black;
+}
+
+section{
+    padding:100px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:#d4af37;
+    margin-bottom:50px;
+}
+
+.about{
+    text-align:center;
+    font-size:20px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#111;
+    border:1px solid #d4af37;
+    padding:30px;
+    border-radius:10px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(212,175,55,0.4);
+}
+
+.card h3{
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.advantages{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.adv{
+    text-align:center;
+    background:#111;
+    padding:30px;
+    border-radius:10px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin-bottom:15px;
+}
+
+form{
+    max-width:600px;
+    margin:30px auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    background:#111;
+    color:white;
+    border:1px solid #444;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#d4af37;
+    color:black;
+    font-weight:bold;
+    border:none;
+    cursor:pointer;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #d4af37;
+    color:#d4af37;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:40px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+.nav-links{
+    display:none;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="navbar">
+<div class="logo">Marcel Tech</div>
+
+<div class="nav-links">
+<a href="#accueil">Accueil</a>
+<a href="#apropos">À propos</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</header>
+
+<section class="hero" id="accueil">
+<div class="hero-content">
+<h1>Marcel Tech</h1>
+
+<p>L'excellence numérique au service de votre ambition.</p>
+
+<a href="#services" class="btn">Découvrir nos services</a>
+</div>
+</section>
+
+<section id="apropos">
+<div class="container">
+
+<h2 class="section-title">À propos</h2>
+
+<div class="about">
+<p>
+Marcel Tech accompagne particuliers, étudiants,
+entrepreneurs et organisations dans leur transformation
+numérique grâce à des solutions fiables, innovantes et
+adaptées à leurs besoins.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+
+<h2 class="section-title">Nos Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Création de Sites Web</h3>
+<p>Sites modernes, responsives et professionnels.</p>
+</div>
+
+<div class="card">
+<h3>Applications Web</h3>
+<p>Développement de plateformes performantes et sécurisées.</p>
+</div>
+
+<div class="card">
+<h3>Maintenance Informatique</h3>
+<p>Support et optimisation de vos systèmes.</p>
+</div>
+
+<div class="card">
+<h3>Assistance Technique</h3>
+<p>Accompagnement personnalisé et résolution de problèmes.</p>
+</div>
+
+<div class="card">
+<h3>Formation Numérique</h3>
+<p>Initiation et perfectionnement aux outils technologiques.</p>
+</div>
+
+<div class="card">
+<h3>Conseil Technologique</h3>
+<p>Orientation stratégique pour vos projets numériques.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Pourquoi Nous Choisir ?</h2>
+
+<div class="advantages">
+
+<div class="adv">
+<h3>Professionnalisme</h3>
+<p>Des solutions de qualité supérieure.</p>
+</div>
+
+<div class="adv">
+<h3>Innovation</h3>
+<p>Des technologies modernes adaptées au marché.</p>
+</div>
+
+<div class="adv">
+<h3>Rapidité</h3>
+<p>Exécution efficace de vos projets.</p>
+</div>
+
+<div class="adv">
+<h3>Excellence</h3>
+<p>Notre priorité est votre satisfaction.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="contact">
+
+<p>📞 +243 816385204</p>
+<p>✉ marcelinzodi3@gmail.com</p>
+<p>📍 Kinshasa, RDC</p>
+
+<form>
+<input type="text" placeholder="Votre nom">
+<input type="email" placeholder="Votre e-mail">
+<textarea rows="6" placeholder="Votre message"></textarea>
+<button type="submit">Envoyer</button>
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Marcel Tech — Excellence • Innovation • Prestige
+</footer>
+
+</body>
+</html>
